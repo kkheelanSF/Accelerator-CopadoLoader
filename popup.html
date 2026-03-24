@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 320px; font-family: sans-serif; padding: 10px; }
+    h3 { margin-top: 0; color: #0070d2; }
+    textarea { width: 100%; height: 150px; font-family: monospace; border: 1px solid #ccc; margin-bottom: 10px; }
+    button { width: 100%; padding: 10px; background: #0070d2; color: white; border: none; cursor: pointer; font-weight: bold; }
+    button:hover { background: #005fb2; }
+    #status { margin-top: 10px; font-size: 12px; color: #555; }
+    .error { color: red; }
+    .success { color: green; }
+  </style>
+</head>
+<body>
+  <h3>Copado Bulk Loader</h3>
+  <p style="font-size: 11px; color: #666;">Format: Type, API Name (one per line)</p>
+  <textarea id="csvInput" placeholder="ApexClass, MyTrigger&#10;CustomField, Account.Status__c"></textarea>
+  <button id="injectBtn">Inject Metadata</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

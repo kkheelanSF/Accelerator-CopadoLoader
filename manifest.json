@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Copado Bulk Loader",
+  "version": "1.0",
+  "description": "Bulk insert metadata to Copado User Stories via CSV.",
+  "permissions": [
+    "activeTab",
+    "cookies",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
